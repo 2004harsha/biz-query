@@ -1,4 +1,4 @@
-# BizQuery
+# BizQuery - https://biz-query.streamlit.app/
 
 Upload PDF or Word documents and ask questions in plain English. BizQuery writes an answer and shows the page and sentence it came from.
 
