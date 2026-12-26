@@ -1,9 +1,13 @@
-streamlit
-pdfplumber
-python-docx
-sentence-transformers
-faiss-cpu
-torch
-transformers
-numpy
-
+# Linux servers get the CPU-only build of PyTorch, which is several GB smaller than the default one.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.11"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.12"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.13"
+torch>=2.4,<3 ; sys_platform != "linux" or platform_machine != "x86_64"
+streamlit>=1.69,<2
+pdfplumber>=0.11,<1
+python-docx>=1.1,<2
+sentence-transformers>=5,<7
+transformers>=4.45,<6
+faiss-cpu>=1.9,<2
+numpy>=1.26,<3
+requests>=2.31,<3

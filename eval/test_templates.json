@@ -1,0 +1,74 @@
+{
+ "answerable": {
+  "Leave Policy": {
+   "Annual entitlement": "I just joined {c} full time, how many days off do I get per year?",
+   "Carry-over": "If I don't use all my PTO at {c} by December, how much of it can I keep?",
+   "Parental leave": "{c} maternity or adoption leave: number of weeks fully paid"
+  },
+  "Information Security Policy": {
+   "Authentication": "How many characters does my {c} login password need to have?",
+   "Incident reporting": "I think someone hacked my account at {c}. What's the time limit for telling the security team?",
+   "Log retention": "{c} audit log retention period"
+  },
+  "Master Services Agreement": {
+   "Payment terms": "What are the invoice payment terms in the {c} master services agreement?",
+   "Limitation of liability": "If something goes badly wrong under our MSA with {c}, what's the most either side could be liable for in a year?",
+   "Termination": "We want to end our MSA with {c} early for no particular reason. How many days' notice do we have to give?"
+  },
+  "Quarterly Financial Report": {
+   "Revenue": "{c} total quarterly revenue",
+   "Margins": "What was {c}'s operating margin last quarter?",
+   "Cash position": "How much cash was {c} sitting on when the quarter closed?"
+  },
+  "Travel and Expense Policy": {
+   "Accommodation": "I'm booking a hotel for a work trip with {c}. What's the most I can spend per night?",
+   "Meals": "{c} daily meal allowance when travelling",
+   "Claim deadlines": "I got back from a work trip for {c} last week, how many days do I have to hand in my receipts?"
+  },
+  "Data Processing Addendum": {
+   "Hosting location": "Which city are the {c} data centres with our customer records in?",
+   "Erasure": "If we cancel our contract with {c}, how many days until they delete our personal data?",
+   "Privacy contact": "Name of the data protection officer at {c}"
+  },
+  "Service Level Agreement": {
+   "Availability": "What uptime percentage does {c} guarantee?",
+   "Critical incidents": "Our whole system is down. How many minutes should it take for a {c} engineer to get back to us on a sev 1 ticket?",
+   "Service credits": "How much of our monthly bill do we get back if {c} breaches the SLA?"
+  },
+  "Procurement Guidelines": {
+   "Competitive quotes": "I need to buy some equipment for {c}. Over what amount do I have to get three quotes?",
+   "Executive approval": "{c} purchase threshold for CFO approval",
+   "Supplier audits": "How many months go by between on-site audits of strategic vendors at {c}?"
+  },
+  "Board Meeting Minutes": {
+   "Acquisition": "How much is {c} paying to buy its competitor?",
+   "Appointments": "Who is the new chief operating officer at {c}?",
+   "Dividend": "What interim dividend per share did {c} declare?"
+  },
+  "Product Requirements Document": {
+   "Launch market": "Where is the {c} product launching first?",
+   "Performance targets": "What's the p95 page load target, in milliseconds, for the {c} product?",
+   "Budget": "{c} engineering budget for the first product release"
+  },
+  "Employee Benefits Guide": {
+   "Retirement plan": "Up to what percent of my salary will {c} match in retirement contributions?",
+   "Learning allowance": "I'd like to take a certification course. How much will {c} reimburse me for learning each year?",
+   "Remote working": "How many days a month am I allowed to work from home at {c}?"
+  },
+  "Business Continuity Plan": {
+   "Recovery objectives": "{c} recovery time objective for core systems, in hours",
+   "Alternate site": "If {c} headquarters is out of action, which city is the backup site in?",
+   "Exercises": "How many weeks apart are the failover tests at {c}?"
+  }
+ },
+ "unanswerable": [
+  "How much notice do I have to give if I resign from {c}?",
+  "What mileage rate does {c} pay when I use my own car for work?",
+  "Does the {c} benefits package include dental cover?",
+  "What interest does {c} charge on late invoice payments?",
+  "How many people does {c} employ?",
+  "Which accounting firm audits the {c} financial statements?",
+  "How long is the probation period for new hires at {c}?",
+  "What will the new {c} product cost customers per month?"
+ ]
+}

@@ -1,0 +1,10 @@
+.venv
+.git
+__pycache__
+.pytest_cache
+data/index
+RESUME.md
+INTERVIEW.md
+.streamlit/secrets.toml
+.claude
+*.zip

@@ -1,0 +1,40 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[server]
+maxUploadSize = 50
+
+# No fixed base: the app follows the visitor's light or dark system setting.
+[theme]
+font = "Schibsted Grotesk:https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap, sans-serif"
+baseRadius = "10px"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#3A362F"
+backgroundColor = "#F4F3F1"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E1C18"
+borderColor = "#D8D4CC"
+
+[theme.light.sidebar]
+backgroundColor = "#1E1C18"
+secondaryBackgroundColor = "#2B2823"
+textColor = "#F1EEE8"
+borderColor = "#1E1C18"
+
+[theme.dark]
+primaryColor = "#777062"
+backgroundColor = "#151412"
+secondaryBackgroundColor = "#24221E"
+textColor = "#F1EEE8"
+borderColor = "#3A3731"
+
+[theme.dark.sidebar]
+backgroundColor = "#0E0D0C"
+secondaryBackgroundColor = "#24221E"
+textColor = "#F1EEE8"
+borderColor = "#24221E"
